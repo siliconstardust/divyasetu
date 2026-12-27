@@ -50,7 +50,7 @@ divyasetu/
 │   │   └── users.ejs          # View all users
 │   ├── home.ejs               # Landing page
 │   └── 404.ejs                # 404 page
-├── .env                       # Environment variables
+├── .env.example               # Copy to .env and fill in
 ├── database.sql               # MySQL schema + seed data
 ├── package.json
 ├── server.js                  # Express app entry point
@@ -105,11 +105,11 @@ This creates the `divyasetu` database with all tables and sample data.
 
 ### Step 4 – Configure environment variables
 
-Edit the `.env` file:
+Copy `.env.example` to `.env`, then edit it:
 
 ```env
 PORT=3000
-SESSION_SECRET=divyasetu_secret_key_2024_very_secure
+SESSION_SECRET=replace_with_a_long_random_string
 
 DB_HOST=localhost
 DB_USER=root
